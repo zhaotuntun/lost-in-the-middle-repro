@@ -1,0 +1,82 @@
+{
+  "config": {
+    "model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com/v1",
+    "num_keys": 300,
+    "positions_1based": [
+      1,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300
+    ],
+    "num_examples_per_position": 20,
+    "query_aware": false,
+    "seed": 42,
+    "temperature": 0.0,
+    "dry_run": false,
+    "python_version": "3.12.10",
+    "os": "Windows 11"
+  },
+  "summary": {
+    "0": {
+      "correct": 20,
+      "total": 20,
+      "position_1based": 1,
+      "accuracy": 100.0,
+      "pct": 0
+    },
+    "49": {
+      "correct": 20,
+      "total": 20,
+      "position_1based": 50,
+      "accuracy": 100.0,
+      "pct": 16
+    },
+    "99": {
+      "correct": 20,
+      "total": 20,
+      "position_1based": 100,
+      "accuracy": 100.0,
+      "pct": 33
+    },
+    "149": {
+      "correct": 19,
+      "total": 20,
+      "position_1based": 150,
+      "accuracy": 95.0,
+      "pct": 50
+    },
+    "199": {
+      "correct": 20,
+      "total": 20,
+      "position_1based": 200,
+      "accuracy": 100.0,
+      "pct": 67
+    },
+    "249": {
+      "correct": 19,
+      "total": 20,
+      "position_1based": 250,
+      "accuracy": 95.0,
+      "pct": 83
+    },
+    "299": {
+      "correct": 20,
+      "total": 20,
+      "position_1based": 300,
+      "accuracy": 100.0,
+      "pct": 100
+    }
+  },
+  "max_accuracy": 100.0,
+  "min_accuracy": 95.0,
+  "max_min_gap": 5.0,
+  "usage": {
+    "elapsed_sec": 11.56,
+    "prompt_tokens": 2107877,
+    "completion_tokens": 7285
+  }
+}
